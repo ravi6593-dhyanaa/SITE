@@ -1,0 +1,6 @@
+{
+  "name": "Site Hisaab",
+  "description": "A ledger/accounting tool for an interior design contractor to track income and expenses per project site.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
